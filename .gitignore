@@ -42,3 +42,4 @@ $RECYCLE.BIN/
 !.vscode/extensions.json
 .history/
 Assets/Addressable_RemoteAsset
+Assets/ThirdPartyAddressable
